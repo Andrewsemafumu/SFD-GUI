@@ -12,7 +12,7 @@ public class ServerConnectionConfig {
     private final String serverUrl;
     
     public ServerConnectionConfig() {
-        this.serverUrl = "http://54.78.153.242:8080";
+        this.serverUrl = "http://52.209.217.152:8080";
     }
     
     public String getServerUrl() {
