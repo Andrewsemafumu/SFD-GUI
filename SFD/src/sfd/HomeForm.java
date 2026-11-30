@@ -8,6 +8,7 @@ package sfd;
 import sfd.api.ApiClient;
 import javax.swing.SwingWorker;
 import java.net.http.HttpResponse;
+import java.util.Arrays;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import javax.swing.JOptionPane;
@@ -63,14 +64,17 @@ public class HomeForm extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jPasswordField1 = new javax.swing.JPasswordField();
         lblTitle = new javax.swing.JLabel();
         emailLb = new javax.swing.JLabel();
         passwordLb = new javax.swing.JLabel();
         txtEmail = new javax.swing.JTextField();
-        txtPassword = new javax.swing.JTextField();
         btnLogIn = new javax.swing.JButton();
         btnSignUp = new javax.swing.JButton();
+        txtPasswordField = new javax.swing.JPasswordField();
         backgroundhomeLbl = new javax.swing.JLabel();
+
+        jPasswordField1.setText("jPasswordField1");
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setBackground(new java.awt.Color(102, 102, 255));
@@ -91,7 +95,6 @@ public class HomeForm extends javax.swing.JFrame {
         passwordLb.setText("Password");
         getContentPane().add(passwordLb, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 220, -1, -1));
         getContentPane().add(txtEmail, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 130, 280, 40));
-        getContentPane().add(txtPassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 210, 280, 40));
 
         btnLogIn.setFont(new java.awt.Font("Helvetica Neue", 1, 18)); // NOI18N
         btnLogIn.setForeground(new java.awt.Color(255, 51, 102));
@@ -113,6 +116,13 @@ public class HomeForm extends javax.swing.JFrame {
         });
         getContentPane().add(btnSignUp, new org.netbeans.lib.awtextra.AbsoluteConstraints(370, 320, 200, 50));
 
+        txtPasswordField.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtPasswordFieldActionPerformed(evt);
+            }
+        });
+        getContentPane().add(txtPasswordField, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 210, 280, 40));
+
         backgroundhomeLbl.setIcon(new javax.swing.ImageIcon(getClass().getResource("/backgroundhome.png"))); // NOI18N
         getContentPane().add(backgroundhomeLbl, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
 
@@ -122,7 +132,7 @@ public class HomeForm extends javax.swing.JFrame {
     private void btnLogInActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLogInActionPerformed
 
         String email = txtEmail.getText().trim();
-        String password = txtPassword.getText();
+        String password = new String(txtPasswordField.getPassword()).trim();
 
         if (email.isEmpty() || password.isEmpty()) {
             JOptionPane.showMessageDialog(this,
@@ -209,6 +219,10 @@ public class HomeForm extends javax.swing.JFrame {
     this.dispose(); // Close current window
     }//GEN-LAST:event_btnSignUpActionPerformed
 
+    private void txtPasswordFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtPasswordFieldActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtPasswordFieldActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -239,10 +253,11 @@ public class HomeForm extends javax.swing.JFrame {
     private javax.swing.JButton btnLogIn;
     private javax.swing.JButton btnSignUp;
     private javax.swing.JLabel emailLb;
+    private javax.swing.JPasswordField jPasswordField1;
     private javax.swing.JLabel lblTitle;
     private javax.swing.JLabel passwordLb;
     private javax.swing.JTextField txtEmail;
-    private javax.swing.JTextField txtPassword;
+    private javax.swing.JPasswordField txtPasswordField;
     // End of variables declaration//GEN-END:variables
 
     // End of variables declaration
